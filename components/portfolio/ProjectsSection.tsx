@@ -21,7 +21,6 @@ interface Project {
 
 interface ProjectsSectionProps {
   kicker: string;
-  title: string;
   projects: Project[];
   demoComingSoon: string;
   clientsLabel: string;
@@ -29,7 +28,6 @@ interface ProjectsSectionProps {
 
 export default function ProjectsSection({
   kicker,
-  title,
   projects,
   demoComingSoon,
   clientsLabel,
@@ -127,7 +125,6 @@ export default function ProjectsSection({
           yoyo
           delay={0.3}
         />
-        <h2 className="experience-title">{title}</h2>
       </div>
       {isMobile ? (
         <div className="projects-mobile-list">

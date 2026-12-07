@@ -48,7 +48,6 @@ const content = {
     educationDegree: "D4 — Informatics Engineering",
     educationPeriod: "2022 — 2026",
     workKicker: "Selected Work",
-    workTitle: "Designed to move products forward",
     finalKicker: "Next",
     finalTitle: "Show both sides of the build.",
     finalBody: "Each case study should explain the interface decisions, the backend architecture, and the tradeoffs behind the final product.",
@@ -127,7 +126,6 @@ const content = {
     educationDegree: "D4 — Teknik Informatika",
     educationPeriod: "2022 — 2026",
     workKicker: "Karya Pilihan",
-    workTitle: "Dirancang untuk mendorong produk maju",
     finalKicker: "Lanjut",
     finalTitle: "Tampilkan dua sisi dari proses build.",
     finalBody: "Setiap case study sebaiknya menjelaskan keputusan interface, arsitektur backend, dan tradeoff di balik produk akhirnya.",
@@ -738,7 +736,6 @@ export default function Portfolio({ cms }: { cms: PortfolioCms }) {
 
       <ProjectsSection
         kicker={copy.workKicker}
-        title={copy.workTitle}
         projects={projects}
         demoComingSoon={language === "en" ? "Demo coming soon" : "Demo menyusul"}
         clientsLabel={copy.clientsLabel}
