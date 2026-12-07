@@ -36,7 +36,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     type: "website",
-    locale: "en_US",
+    locale: "id_ID",
     url: "https://novalaula.dev",
     title: "Muhammad Noval Aula — Full-Stack Developer",
     description:
@@ -68,7 +68,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
   // suppressHydrationWarning tolerates extension-injected attributes
   // (e.g. data-*-ext-installed) on <html>/<body> during hydration.
   return (
-    <html lang="en" className="dark" suppressHydrationWarning>
+    <html lang="id" className="dark" suppressHydrationWarning>
       <body className={`${inter.variable} ${spaceGrotesk.variable}`} suppressHydrationWarning>{children}</body>
     </html>
   );

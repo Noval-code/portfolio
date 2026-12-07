@@ -38,9 +38,9 @@ const content = {
       "Full-Stack Developer & Systems Architect. Specializing in Web Platforms and Automation systems.",
     aboutKicker: "WHO AM I?",
     aboutTitle:
-      "Hi! I'm Muhammad Noval Aula, based in Slawi, Tegal — a Full-Stack Developer with 4 years of experience in web development.",
+      "Hi! I'm Muhammad Noval Aula, based in Slawi, Tegal — a Full-Stack Developer with 3 years of experience in web development.",
     aboutBody: [
-      "Hi! I'm Muhammad Noval Aula, based in Slawi, Tegal — a Full-Stack Developer with 4 years of experience in web development. I enjoy building web applications that are not only visually appealing but also functional, scalable, and designed to solve real-world problems.",
+      "Hi! I'm Muhammad Noval Aula, based in Slawi, Tegal — a Full-Stack Developer with 3 years of experience in web development. I enjoy building web applications that are not only visually appealing but also functional, scalable, and designed to solve real-world problems.",
       "For me, being a developer is not just about writing code, but also about understanding problems and turning ideas into meaningful solutions through technology.I'm always open to new opportunities, exciting challenges, and collaborations. Feel free to reach out! 🚀",
     ],
     educationTitle: "Education",
@@ -117,9 +117,9 @@ const content = {
       "Full-Stack Developer & Systems Architect. Spesialisasi di platform web dan sistem otomatisasi.",
     aboutKicker: "WHO AM I?",
     aboutTitle:
-      "Hai! Aku Muhammad Noval Aula, berbasis di Slawi, Tegal — seorang Fullstack Developer dengan pengalaman 4 tahun di bidang web development.",
+      "Hai! Aku Muhammad Noval Aula, berbasis di Slawi, Tegal — seorang Fullstack Developer dengan pengalaman 3 tahun di bidang web development.",
     aboutBody: [
-      "Hai! Aku Muhammad Noval Aula, berbasis di Slawi, Tegal — seorang Full-Stack Developer dengan pengalaman 4 tahun di bidang web development. Aku senang membangun aplikasi web yang tidak hanya menarik secara visual tetapi juga fungsional, scalable, dan dirancang untuk menyelesaikan masalah nyata.",
+      "Hai! Aku Muhammad Noval Aula, berbasis di Slawi, Tegal — seorang Full-Stack Developer dengan pengalaman 3 tahun di bidang web development. Aku senang membangun aplikasi web yang tidak hanya menarik secara visual tetapi juga fungsional, scalable, dan dirancang untuk menyelesaikan masalah nyata.",
       "Bagiku, menjadi developer bukan sekadar menulis kode, tetapi juga tentang memahami masalah dan mengubah ide menjadi solusi yang bermakna melalui teknologi. Aku selalu terbuka untuk peluang, tantangan, dan kolaborasi baru. Jangan ragu untuk menghubungi! 🚀",
     ],
     educationTitle: "Pendidikan",
@@ -301,7 +301,7 @@ const bentoCards: BentoCardData[] = bentoCardOrder
 export default function Portfolio({ cms }: { cms: PortfolioCms }) {
   const root = useRef<HTMLElement>(null);
   const certTrackRef = useRef<HTMLDivElement>(null);
-  const [language, setLanguage] = useState<"en" | "id">("en");
+  const [language, setLanguage] = useState<"en" | "id">("id");
 
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [lightbox, setLightbox] = useState<null | {

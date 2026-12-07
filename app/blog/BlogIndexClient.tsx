@@ -21,7 +21,7 @@ const copy = {
 };
 
 export default function BlogIndexClient({ initialPosts }: { initialPosts: Record<BlogLang, PostMeta[]> }) {
-  const [lang, setLang] = useState<BlogLang>("en");
+  const [lang, setLang] = useState<BlogLang>("id");
   const t = copy[lang];
 
   // Posts per bahasa sudah di-fetch server-side; toggle bahasa hanya memilih array.
